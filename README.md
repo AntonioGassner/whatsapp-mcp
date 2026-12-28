@@ -57,7 +57,7 @@ Keep the patched dependency rather than restoring the old vulnerable version pin
 1. **Clone the repository**
 
    ```bash
-   git clone https://github.com/verygoodplugins/whatsapp-mcp.git
+   git clone https://github.com/AntonioGassner/whatsapp-mcp.git
    cd whatsapp-mcp
    ```
 
